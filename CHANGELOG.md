@@ -58,7 +58,7 @@ every capture taken after its tag is held-out data for it.
 
 - Baseline comparison (`protocols/baseline-comparison.md`,
   `artifact/baseline-comparison.json`): flat baseline, `v0.1.0` and `v0.2.0`
-  on 21 development and 9 hold-out captures.
+  on 21 development and 10 hold-out captures.
 - Failure injection (`protocols/failure-injection.md`,
   `artifact/failure-injection.json`): transport faults, 55 seam faults on six
   real captures, and a real interface change.
