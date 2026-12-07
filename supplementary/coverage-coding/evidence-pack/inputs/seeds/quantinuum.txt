@@ -1,0 +1,6 @@
+https://docs.quantinuum.com/
+https://docs.quantinuum.com/nexus/
+https://github.com/CQCL/pytket
+https://github.com/CQCL/pytket-quantinuum
+https://github.com/CQCL/qnexus
+https://pypi.org/project/qnexus/

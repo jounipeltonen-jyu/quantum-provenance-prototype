@@ -1,0 +1,31 @@
+platform,attribute_id,attribute,resolved_rating,proposed_rating,reason,changes_score,decision
+IQM Resonance,C1,Logical-to-physical assignment,direct,conditional,Same client stack as VTT QX. qubit_mapping is stored only when the submitter passes it; the Qiskit path passes none (C-24: non-default choice). Align with VTT QX.,yes,conditional
+IQM Resonance,QC6,Operation durations,direct,direct,"(no change) VTT QX should follow: gate durations come from the same calibration data; VTT's ""None when absent"" applies to IQM equally.",yes,direct
+VTT QX,QC6,Operation durations,conditional,direct,Align with IQM Resonance (same calibration-data route).,yes,direct
+IQM Resonance,QC8,Device identity,application_only,DECIDE,Same mechanism on both (calibration-set ID resolved to a DUT label when the record and target alias are available). Choose one rating for both: conditional (route accepted) or application_only.,yes,application_only
+VTT QX,QC8,Device identity,conditional,DECIDE,As IQM Resonance QC8.,yes,application_only
+VTT QX,QC10,Execution-associated characterization,conditional,direct,Align with IQM Resonance: the job records the calibration set used (rule 2: a characterization identifier linked to the job counts as direct); note that the metric set returned is the latest for that calibration set.,yes,direct
+QuEra (Amazon Braket),E8,Queue duration,unavailable,conditional,"Same Braket API as Amazon Braket E8, resolved conditional (status times only via a pre-configured EventBridge rule).",yes,conditional
+QuEra (Amazon Braket),C2,Compiled program,derivable,DECIDE,"Amazon Braket C2 note says no compiled program for QuEra; QuEra C2 was resolved derivable from results.json additionalMetadata.action. If that action is the client-discretized submitted program, it is not a provider-adjusted program (analog definition of C2) and the rating should be unavailable; if Braket returns its own adjusted program, derivable/direct and fix the Braket note.",yes,unavailable
+Microsoft Azure Quantum,Q5,Program depth,derivable,conditional,"C-26: Q4 resolved conditional (QIR with control flow); Q5 and Q6 must follow, or Q4 returns to derivable.",yes,conditional
+Microsoft Azure Quantum,Q6,Program size,derivable,conditional,As Q5.,yes,conditional
+Amazon Braket,S7,Availability metadata,unavailable,DECIDE,"QuEra S7 is conditional partly because of queueInfo.message, which is a general Braket field. Either Braket S7 becomes conditional too, or QuEra S7 rests on shotStatus (AHS-specific) only and the note drops queueInfo.",yes,conditional
+AQT,S2,Access method,unavailable,application_only,C-23: a submission route the provider does not record is application_only.,no,application_only
+D-Wave,S2,Access method,unavailable,application_only,C-23: a submission route the provider does not record is application_only.,no,application_only
+Google Quantum AI,S2,Access method,unavailable,application_only,C-23: a submission route the provider does not record is application_only.,no,application_only
+IQM Resonance,S2,Access method,unavailable,application_only,C-23: a submission route the provider does not record is application_only.,no,application_only
+Quandela,S2,Access method,unavailable,application_only,C-23: a submission route the provider does not record is application_only.,no,application_only
+Quantinuum,S2,Access method,unavailable,application_only,C-23: a submission route the provider does not record is application_only.,no,application_only
+VTT QX,S2,Access method,unavailable,application_only,C-23: a submission route the provider does not record is application_only.,no,application_only
+AQT,Q7,Applied encoding,unavailable,application_only,Encoding is the user's choice and is not recorded (as on the 7 platforms rated application_only).,no,application_only
+IonQ,Q7,Applied encoding,unavailable,application_only,Encoding is the user's choice and is not recorded (as on the 7 platforms rated application_only).,no,application_only
+Microsoft Azure Quantum,Q7,Applied encoding,unavailable,application_only,Encoding is the user's choice and is not recorded (as on the 7 platforms rated application_only).,no,application_only
+Quandela,Q7,Applied encoding,unavailable,application_only,Encoding is the user's choice and is not recorded (as on the 7 platforms rated application_only).,no,application_only
+Quantinuum,Q7,Applied encoding,unavailable,application_only,Encoding is the user's choice and is not recorded (as on the 7 platforms rated application_only).,no,application_only
+VTT QX,Q7,Applied encoding,unavailable,application_only,Encoding is the user's choice and is not recorded (as on the 7 platforms rated application_only).,no,application_only
+qBraid,Q7,Applied encoding,unavailable,application_only,Encoding is the user's choice and is not recorded (as on the 7 platforms rated application_only).,no,application_only
+Google Quantum AI,E5,Number of iterations,unavailable,application_only,"No session or iteration construct; a hybrid loop runs in the application (as AQT, D-Wave).",no,application_only
+Pasqal,E5,Number of iterations,unavailable,application_only,"No session or iteration construct; a hybrid loop runs in the application (as AQT, D-Wave).",no,application_only
+Quantinuum,E5,Number of iterations,unavailable,application_only,"No session or iteration construct; a hybrid loop runs in the application (as AQT, D-Wave).",no,application_only
+AQT,C5,Compilation time,unavailable,application_only,"Compilation is client-side (Qiskit), as for AQT C4.",no,application_only
+Google Quantum AI,C4,Random seed,unavailable,application_only,"Compilation is client-side (Cirq), as for Google C5.",no,application_only

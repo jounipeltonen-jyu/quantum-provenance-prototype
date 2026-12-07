@@ -1,0 +1,5 @@
+https://docs.meetiqm.com/
+https://github.com/iqm-finland/iqm-client
+https://github.com/iqm-finland/qiskit-on-iqm
+https://pypi.org/project/iqm-client/
+https://pypi.org/project/qiskit-on-iqm/

@@ -1,0 +1,4 @@
+https://github.com/qiskit-community/qiskit-aqt-provider
+https://pypi.org/project/qiskit-aqt-provider/
+https://qiskit-community.github.io/qiskit-aqt-provider/
+https://www.aqt.eu/

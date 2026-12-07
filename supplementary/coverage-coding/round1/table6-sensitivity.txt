@@ -1,0 +1,107 @@
+sheet: round1/coding-resolved.csv
+
+== fixed rule
+  Program      comprehensive  1  partial  9  limited  5  of 15  mean coverage 0.45
+  Computer     comprehensive  5  partial  9  limited  1  of 15  mean coverage 0.64
+  Compilation  comprehensive  0  partial  0  limited 15  of 15  mean coverage 0.14
+  Execution    comprehensive  4  partial 10  limited  1  of 15  mean coverage 0.63
+  Software     comprehensive  0  partial  1  limited 14  of 15  mean coverage 0.20
+  strongest (mean coverage): Computer
+  weakest (mean coverage): Compilation
+  most comprehensive cells: Computer
+  fewest comprehensive cells: Compilation, Software
+
+== comprehensive 0.65
+  Program      comprehensive  3  partial  7  limited  5  of 15  mean coverage 0.45
+  Computer     comprehensive  6  partial  8  limited  1  of 15  mean coverage 0.64
+  Compilation  comprehensive  0  partial  0  limited 15  of 15  mean coverage 0.14
+  Execution    comprehensive  8  partial  6  limited  1  of 15  mean coverage 0.63
+  Software     comprehensive  0  partial  1  limited 14  of 15  mean coverage 0.20
+  strongest (mean coverage): Computer
+  weakest (mean coverage): Compilation
+  most comprehensive cells: Execution
+  fewest comprehensive cells: Compilation, Software
+  cells changed from the fixed rule: 7
+    Amazon Braket / Execution: partial -> comprehensive
+    Google Quantum AI / Execution: partial -> comprehensive
+    Google Quantum AI / Program: partial -> comprehensive
+    IonQ / Computer: partial -> comprehensive
+    IonQ / Execution: partial -> comprehensive
+    Microsoft Azure Quantum / Execution: partial -> comprehensive
+    QuEra (Amazon Braket) / Program: partial -> comprehensive
+
+== comprehensive 0.85
+  Program      comprehensive  0  partial 10  limited  5  of 15  mean coverage 0.45
+  Computer     comprehensive  1  partial 13  limited  1  of 15  mean coverage 0.64
+  Compilation  comprehensive  0  partial  0  limited 15  of 15  mean coverage 0.14
+  Execution    comprehensive  0  partial 14  limited  1  of 15  mean coverage 0.63
+  Software     comprehensive  0  partial  1  limited 14  of 15  mean coverage 0.20
+  strongest (mean coverage): Computer
+  weakest (mean coverage): Compilation
+  most comprehensive cells: Computer
+  fewest comprehensive cells: Program, Compilation, Execution, Software
+  cells changed from the fixed rule: 9
+    D-Wave / Program: comprehensive -> partial
+    Google Quantum AI / Computer: comprehensive -> partial
+    IBM Quantum / Computer: comprehensive -> partial
+    IBM Quantum / Execution: comprehensive -> partial
+    IQM Resonance / Computer: comprehensive -> partial
+    IQM Resonance / Execution: comprehensive -> partial
+    Quantinuum / Execution: comprehensive -> partial
+    VTT QX / Computer: comprehensive -> partial
+    VTT QX / Execution: comprehensive -> partial
+
+== limited 0.30
+  Program      comprehensive  1  partial 11  limited  3  of 15  mean coverage 0.45
+  Computer     comprehensive  5  partial  9  limited  1  of 15  mean coverage 0.64
+  Compilation  comprehensive  0  partial  1  limited 14  of 15  mean coverage 0.14
+  Execution    comprehensive  4  partial 10  limited  1  of 15  mean coverage 0.63
+  Software     comprehensive  0  partial  1  limited 14  of 15  mean coverage 0.20
+  strongest (mean coverage): Computer
+  weakest (mean coverage): Compilation
+  most comprehensive cells: Computer
+  fewest comprehensive cells: Compilation, Software
+  cells changed from the fixed rule: 3
+    Amazon Braket / Program: limited -> partial
+    Microsoft Azure Quantum / Program: limited -> partial
+    Quantinuum / Compilation: limited -> partial
+
+== limited 0.50
+  Program      comprehensive  1  partial  7  limited  7  of 15  mean coverage 0.45
+  Computer     comprehensive  5  partial  7  limited  3  of 15  mean coverage 0.64
+  Compilation  comprehensive  0  partial  0  limited 15  of 15  mean coverage 0.14
+  Execution    comprehensive  4  partial  9  limited  2  of 15  mean coverage 0.63
+  Software     comprehensive  0  partial  1  limited 14  of 15  mean coverage 0.20
+  strongest (mean coverage): Computer
+  weakest (mean coverage): Compilation
+  most comprehensive cells: Computer
+  fewest comprehensive cells: Compilation, Software
+  cells changed from the fixed rule: 5
+    IonQ / Program: partial -> limited
+    Quandela / Computer: partial -> limited
+    Quantinuum / Program: partial -> limited
+    Rigetti / Execution: partial -> limited
+    qBraid / Computer: partial -> limited
+
+== share direct/derivable
+  Program      comprehensive  7  partial  1  limited  7  of 15  mean coverage 0.51
+  Computer     comprehensive  5  partial  8  limited  2  of 15  mean coverage 0.61
+  Compilation  comprehensive  0  partial  0  limited 15  of 15  mean coverage 0.09
+  Execution    comprehensive  4  partial 10  limited  1  of 15  mean coverage 0.62
+  Software     comprehensive  0  partial  1  limited 14  of 15  mean coverage 0.15
+  strongest (mean coverage): Execution
+  weakest (mean coverage): Compilation
+  most comprehensive cells: Program
+  fewest comprehensive cells: Compilation, Software
+  cells changed from the fixed rule: 9
+    Google Quantum AI / Program: partial -> comprehensive
+    IQM Resonance / Program: partial -> comprehensive
+    IonQ / Program: partial -> limited
+    Pasqal / Program: partial -> comprehensive
+    QuEra (Amazon Braket) / Program: partial -> comprehensive
+    Quantinuum / Program: partial -> limited
+    VTT QX / Program: partial -> comprehensive
+    qBraid / Computer: partial -> limited
+    qBraid / Program: partial -> comprehensive
+
+written: round1/table6-resolved.csv

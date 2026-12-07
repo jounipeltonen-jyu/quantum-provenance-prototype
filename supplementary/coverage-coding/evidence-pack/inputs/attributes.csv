@@ -1,0 +1,42 @@
+id,category,attribute,definition_gate_model,analogue_annealing,analogue_analog_neutral_atom,analogue_photonic
+Q1,Program,Operations used,Operation types and counts of the executed program (gate names),Problem terms (linear and quadratic biases),Driving-field and local-detuning terms,"Optical components (beam splitters, phase shifters)"
+Q2,Program,Measurements,Which qubits are measured and into which classical bits,Read-out of all problem variables (rate as derivable if implicit),Site read-out (pre/post sequence),Detected modes and detector configuration
+Q3,Program,Execution order,Order of operations in the program as executed,not_applicable,Time ordering of waveform segments,Component order in the interferometer
+Q4,Program,Program width,Number of qubits used,Number of problem variables,Number of atom sites (register size),Number of modes and input photons
+Q5,Program,Program depth,Circuit depth,not_applicable,Program duration (total evolution time),Interferometer depth
+Q6,Program,Program size,Total number of operations,Number of non-zero problem terms,Number of waveform breakpoints,Number of components
+Q7,Program,Applied encoding,"How classical input was encoded (e.g. amplitude, angle)",Problem formulation type (QUBO/Ising/BQM/CQM),Problem-to-register mapping,Input state encoding
+QC1,Computer,Capacity,Number of physical qubits,Number of qubits in the working graph,Maximum number of sites,Number of modes / photon sources
+QC2,Computer,Coherence metrics,T1/T2 (or equivalents) per qubit,not_applicable unless exposed,Rydberg T1/T2 figures,not_applicable unless exposed
+QC3,Computer,Connectivity,Coupling map / topology,Working graph (active qubits and couplers),Lattice geometry and spacing constraints,Interferometer topology / mode connectivity
+QC4,Computer,Native operation set,Native or basis gates,Supported problem parameters and ranges,Supported field ranges and resolutions,Native components
+QC5,Computer,Operation quality,Gate fidelities or errors,Qubit or coupler quality figures if exposed,Rabi/detuning error figures,"Source efficiency, indistinguishability, transmission/loss"
+QC6,Computer,Operation durations,Gate durations,Annealing time ranges and timing parameters,Time resolution / minimum durations,Timing of sources and detection
+QC7,Computer,Read-out quality,Readout fidelity or error,Read-out error figures if exposed,Ground/Rydberg detection errors,Detector efficiency / dark counts
+QC8,Computer,Device identity,Device or backend name and identifier recorded with the job,same,same,same
+QC9,Computer,Hardware operator identity,Organisation operating the hardware (distinct from the access platform),same,same,same
+QC10,Computer,Execution-associated characterization,"Characterization explicitly linked to the job (identifier or as-of-execution snapshot), not only current values",same,same,same
+C1,Compilation,Logical-to-physical assignment,Qubit layout of the executed program,Minor embedding,Atom-to-site arrangement when the provider changes it (not_applicable if the user fixes sites),Logical-to-physical mode mapping
+C2,Compilation,Compiled program,Provider- or client-compiled program retained with the job,Embedded problem as sent to the QPU,"Program after provider-side adjustment (rounding, calibration)",Compiled circuit / unitary decomposition
+C3,Compilation,Optimization settings,"Optimization level, passes, routing method","Embedding parameters, chain strength",Rounding/discretization settings,Compilation options
+C4,Compilation,Random seed,Seed used by compilation,Embedding seed,not_applicable unless compilation is stochastic,Compilation seed
+C5,Compilation,Compilation time,Duration of compilation,Embedding time,Provider compilation time,Compilation time
+C6,Compilation,Compiler identity and version,Which compiler/transpiler and version produced the compiled program,Embedding tool and version,Provider compiler and version,Compiler and version
+E1,Execution,Input data and parameters,Parameter values and run options submitted with the job,"Solver parameters (num_reads, annealing_time, ...)",Run options,Run options and input state
+E2,Execution,Output data,Job results retrievable after completion,"Sample set (samples, energies, occurrences)",Per-shot site occupations,Detection events / output distribution
+E3,Execution,Number of shots,Shots requested (and executed if different),num_reads,Shots,Shots / samples
+E4,Execution,Intermediate results,Results of intermediate iterations or partial results,same,same,same
+E5,Execution,Number of iterations,Iterations of a hybrid or repeated workflow linked to the job,same,same,same
+E6,Execution,Execution duration,QPU or execution time of the job,QPU access/sampling time,Execution time,Execution time
+E7,Execution,Error mitigation,Mitigation or suppression applied or requested,Post-processing applied (e.g. chain-break resolution),Post-processing applied,Post-selection / mitigation applied
+E8,Execution,Queue duration,Time the job waited before running (or timestamps allowing derivation),same,same,same
+E9,Execution,Creation and completion time,Job creation and completion timestamps,same,same,same
+E10,Execution,Job identifier,Provider job identifier,Problem identifier,same,same
+E11,Execution,Job status,"Lifecycle status, including failure reason",same,same,same
+S1,Software,Backend software version,Version of the device/backend software that ran the job,Solver version,same,same
+S2,Software,Access method,"Interface through which the job was submitted/retrieved, recorded with the job",same,same,same
+S3,Software,API version,"Version of the service API used, recorded or selectable",same,same,same
+S4,Software,Client SDK version,"Version of the client SDK used to submit, recorded with the job",same,same,same
+S5,Software,Execution environment,Provider-side runtime/container image or environment used,same,same,same
+S6,Software,Retrieval timestamp,"Time at which provenance data was retrieved, returned by the interface",same,same,same
+S7,Software,Availability metadata,"Field-level indication of which values are missing, restricted, or expired",same,same,same

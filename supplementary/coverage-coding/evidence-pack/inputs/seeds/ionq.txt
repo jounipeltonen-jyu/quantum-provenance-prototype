@@ -1,0 +1,4 @@
+https://docs.ionq.com/
+https://docs.ionq.com/api-reference/
+https://github.com/Qiskit-Partners/qiskit-ionq
+https://pypi.org/project/qiskit-ionq/

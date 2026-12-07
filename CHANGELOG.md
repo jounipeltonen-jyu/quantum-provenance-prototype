@@ -80,6 +80,15 @@ every capture taken after its tag is held-out data for it.
 
 - Evidence ledgers: dated errata for versions at the July 2026 cutoff and the
   QuEra "authenticated" wording.
+- Coverage coding (`supplementary/coverage-coding/`): rubric (C-1 to C-26),
+  attribute list, coding template, AI-compiled evidence pack (v1 and v2) with
+  the agents' inputs, both codings of the July 2026 round, the AI coders'
+  ratings, the second coder's review, blind sample and spot check, the
+  resolution and consistency logs, the final ratings behind Table 6 and
+  Appendix A, and the scripts for checking sheets and computing cells,
+  agreement, and sensitivity.
+- Licence: data and documentation in `supplementary/` under CC BY 4.0
+  (`supplementary/LICENSE.md`); code remains MIT.
 
 ## 0.1.0 — 2026-07-20
 

@@ -1,0 +1,4 @@
+https://cloud.quandela.com/
+https://github.com/Quandela/Perceval
+https://perceval.quandela.net/docs/
+https://pypi.org/project/perceval-quandela/

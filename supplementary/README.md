@@ -58,6 +58,20 @@ required to run the artifact.
   See [`provider-evidence/README.md`](provider-evidence/README.md) for the
   complete platform index with direct links to all 15 ledgers.
 
+### 6. Coverage coding
+
+- [`coverage-coding/`](coverage-coding) — the rubric, attribute list, coding
+  template, AI-compiled evidence pack, both codings of the July 2026 round
+  with the AI coders' ratings, the review, resolution and consistency logs,
+  the final ratings behind Table 6 and Appendix A of the paper, and the
+  scripts that check a sheet and compute the cells, agreement, and
+  sensitivity. See [`coverage-coding/README.md`](coverage-coding/README.md).
+
+## Licence
+
+Data and documentation in this directory are licensed under CC BY 4.0, and
+code under the MIT licence of the repository; see [`LICENSE.md`](LICENSE.md).
+
 ## Synthetic fixtures ↔ public provider evidence
 
 The fixtures under [`../tests/fixtures/`](../tests/fixtures) are **synthetic,

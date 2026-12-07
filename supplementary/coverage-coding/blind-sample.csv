@@ -1,0 +1,41 @@
+platform,attribute_id,seed,population
+AQT,C2,20261204,478 agreed rows
+AQT,C6,20261204,478 agreed rows
+AQT,E4,20261204,478 agreed rows
+AQT,QC10,20261204,478 agreed rows
+Amazon Braket,E10,20261204,478 agreed rows
+Amazon Braket,E4,20261204,478 agreed rows
+Amazon Braket,Q7,20261204,478 agreed rows
+D-Wave,Q3,20261204,478 agreed rows
+D-Wave,QC2,20261204,478 agreed rows
+D-Wave,QC4,20261204,478 agreed rows
+D-Wave,QC7,20261204,478 agreed rows
+D-Wave,S7,20261204,478 agreed rows
+Google Quantum AI,E1,20261204,478 agreed rows
+IBM Quantum,E2,20261204,478 agreed rows
+IBM Quantum,Q7,20261204,478 agreed rows
+IQM Resonance,E10,20261204,478 agreed rows
+IQM Resonance,Q4,20261204,478 agreed rows
+IQM Resonance,S1,20261204,478 agreed rows
+IQM Resonance,S5,20261204,478 agreed rows
+IonQ,E2,20261204,478 agreed rows
+Microsoft Azure Quantum,E6,20261204,478 agreed rows
+Microsoft Azure Quantum,QC6,20261204,478 agreed rows
+Microsoft Azure Quantum,S1,20261204,478 agreed rows
+Microsoft Azure Quantum,S2,20261204,478 agreed rows
+Pasqal,E6,20261204,478 agreed rows
+Pasqal,QC4,20261204,478 agreed rows
+Pasqal,S1,20261204,478 agreed rows
+QuEra (Amazon Braket),C1,20261204,478 agreed rows
+QuEra (Amazon Braket),E9,20261204,478 agreed rows
+QuEra (Amazon Braket),Q4,20261204,478 agreed rows
+Quandela,C3,20261204,478 agreed rows
+Quandela,E4,20261204,478 agreed rows
+Quantinuum,C5,20261204,478 agreed rows
+Quantinuum,S3,20261204,478 agreed rows
+Rigetti,Q3,20261204,478 agreed rows
+Rigetti,QC5,20261204,478 agreed rows
+VTT QX,Q6,20261204,478 agreed rows
+qBraid,E1,20261204,478 agreed rows
+qBraid,E6,20261204,478 agreed rows
+qBraid,E7,20261204,478 agreed rows

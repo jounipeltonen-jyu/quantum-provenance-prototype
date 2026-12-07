@@ -1,0 +1,76 @@
+platform,category,coverage,fixed rule,comprehensive 0.65,comprehensive 0.85,limited 0.30,limited 0.50,share direct/derivable
+AQT,Compilation,0.000,limited,limited,limited,limited,limited,limited
+AQT,Computer,0.600,partial,partial,partial,partial,partial,partial
+AQT,Execution,0.212,limited,limited,limited,limited,limited,limited
+AQT,Program,0.000,limited,limited,limited,limited,limited,limited
+AQT,Software,0.143,limited,limited,limited,limited,limited,limited
+Amazon Braket,Compilation,0.167,limited,limited,limited,limited,limited,limited
+Amazon Braket,Computer,0.633,partial,partial,partial,partial,partial,partial
+Amazon Braket,Execution,0.697,partial,comprehensive,partial,partial,partial,partial
+Amazon Braket,Program,0.381,limited,limited,limited,partial,limited,limited
+Amazon Braket,Software,0.286,limited,limited,limited,limited,limited,limited
+D-Wave,Compilation,0.167,limited,limited,limited,limited,limited,limited
+D-Wave,Computer,0.593,partial,partial,partial,partial,partial,partial
+D-Wave,Execution,0.606,partial,partial,partial,partial,partial,partial
+D-Wave,Program,0.800,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+D-Wave,Software,0.286,limited,limited,limited,limited,limited,limited
+Google Quantum AI,Compilation,0.167,limited,limited,limited,limited,limited,limited
+Google Quantum AI,Computer,0.833,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+Google Quantum AI,Execution,0.697,partial,comprehensive,partial,partial,partial,partial
+Google Quantum AI,Program,0.667,partial,comprehensive,partial,partial,partial,comprehensive
+Google Quantum AI,Software,0.143,limited,limited,limited,limited,limited,limited
+IBM Quantum,Compilation,0.222,limited,limited,limited,limited,limited,limited
+IBM Quantum,Computer,0.833,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+IBM Quantum,Execution,0.818,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+IBM Quantum,Program,0.524,partial,partial,partial,partial,partial,partial
+IBM Quantum,Software,0.524,partial,partial,partial,partial,partial,partial
+IQM Resonance,Compilation,0.278,limited,limited,limited,limited,limited,limited
+IQM Resonance,Computer,0.800,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+IQM Resonance,Execution,0.758,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+IQM Resonance,Program,0.619,partial,partial,partial,partial,partial,comprehensive
+IQM Resonance,Software,0.143,limited,limited,limited,limited,limited,limited
+IonQ,Compilation,0.111,limited,limited,limited,limited,limited,limited
+IonQ,Computer,0.733,partial,comprehensive,partial,partial,partial,partial
+IonQ,Execution,0.697,partial,comprehensive,partial,partial,partial,partial
+IonQ,Program,0.429,partial,partial,partial,partial,limited,limited
+IonQ,Software,0.238,limited,limited,limited,limited,limited,limited
+Microsoft Azure Quantum,Compilation,0.111,limited,limited,limited,limited,limited,limited
+Microsoft Azure Quantum,Computer,0.233,limited,limited,limited,limited,limited,limited
+Microsoft Azure Quantum,Execution,0.667,partial,comprehensive,partial,partial,partial,partial
+Microsoft Azure Quantum,Program,0.381,limited,limited,limited,partial,limited,limited
+Microsoft Azure Quantum,Software,0.190,limited,limited,limited,limited,limited,limited
+Pasqal,Compilation,0.000,limited,limited,limited,limited,limited,limited
+Pasqal,Computer,0.600,partial,partial,partial,partial,partial,partial
+Pasqal,Execution,0.636,partial,partial,partial,partial,partial,partial
+Pasqal,Program,0.619,partial,partial,partial,partial,partial,comprehensive
+Pasqal,Software,0.190,limited,limited,limited,limited,limited,limited
+QuEra (Amazon Braket),Compilation,0.000,limited,limited,limited,limited,limited,limited
+QuEra (Amazon Braket),Computer,0.900,comprehensive,comprehensive,comprehensive,comprehensive,comprehensive,comprehensive
+QuEra (Amazon Braket),Execution,0.606,partial,partial,partial,partial,partial,partial
+QuEra (Amazon Braket),Program,0.667,partial,comprehensive,partial,partial,partial,comprehensive
+QuEra (Amazon Braket),Software,0.286,limited,limited,limited,limited,limited,limited
+Quandela,Compilation,0.056,limited,limited,limited,limited,limited,limited
+Quandela,Computer,0.444,partial,partial,partial,partial,limited,partial
+Quandela,Execution,0.545,partial,partial,partial,partial,partial,partial
+Quandela,Program,0.000,limited,limited,limited,limited,limited,limited
+Quandela,Software,0.000,limited,limited,limited,limited,limited,limited
+Quantinuum,Compilation,0.389,limited,limited,limited,partial,limited,limited
+Quantinuum,Computer,0.600,partial,partial,partial,partial,partial,partial
+Quantinuum,Execution,0.758,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+Quantinuum,Program,0.429,partial,partial,partial,partial,limited,limited
+Quantinuum,Software,0.143,limited,limited,limited,limited,limited,limited
+Rigetti,Compilation,0.000,limited,limited,limited,limited,limited,limited
+Rigetti,Computer,0.567,partial,partial,partial,partial,partial,partial
+Rigetti,Execution,0.424,partial,partial,partial,partial,limited,partial
+Rigetti,Program,0.000,limited,limited,limited,limited,limited,limited
+Rigetti,Software,0.048,limited,limited,limited,limited,limited,limited
+VTT QX,Compilation,0.278,limited,limited,limited,limited,limited,limited
+VTT QX,Computer,0.800,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+VTT QX,Execution,0.758,comprehensive,comprehensive,partial,comprehensive,comprehensive,comprehensive
+VTT QX,Program,0.619,partial,partial,partial,partial,partial,comprehensive
+VTT QX,Software,0.190,limited,limited,limited,limited,limited,limited
+qBraid,Compilation,0.111,limited,limited,limited,limited,limited,limited
+qBraid,Computer,0.433,partial,partial,partial,partial,limited,limited
+qBraid,Execution,0.636,partial,partial,partial,partial,partial,partial
+qBraid,Program,0.619,partial,partial,partial,partial,partial,comprehensive
+qBraid,Software,0.190,limited,limited,limited,limited,limited,limited

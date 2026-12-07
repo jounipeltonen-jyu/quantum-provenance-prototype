@@ -1,0 +1,6 @@
+https://docs.dwavesys.com/
+https://docs.dwavesys.com/docs/latest/c_leap.html
+https://docs.ocean.dwavesys.com/
+https://github.com/dwavesystems/dwave-cloud-client
+https://github.com/dwavesystems/dwave-ocean-sdk
+https://pypi.org/project/dwave-cloud-client/

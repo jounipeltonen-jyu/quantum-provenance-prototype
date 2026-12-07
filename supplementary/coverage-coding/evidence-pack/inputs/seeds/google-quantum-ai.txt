@@ -1,0 +1,6 @@
+https://github.com/quantumlib/Cirq
+https://github.com/quantumlib/Cirq/releases
+https://github.com/quantumlib/Cirq/tree/main/cirq-google
+https://pypi.org/project/cirq-google/
+https://quantumai.google/
+https://quantumai.google/cirq

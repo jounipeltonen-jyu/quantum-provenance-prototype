@@ -1,0 +1,5 @@
+https://docs.qbraid.com/
+https://docs.qbraid.com/api-reference
+https://github.com/qBraid/qBraid
+https://pypi.org/project/qbraid/
+https://sdk.qbraid.com/

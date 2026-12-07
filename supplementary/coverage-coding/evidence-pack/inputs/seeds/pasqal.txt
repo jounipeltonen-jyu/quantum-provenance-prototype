@@ -1,0 +1,6 @@
+https://docs.pasqal.com/
+https://github.com/pasqal-io/Pulser
+https://github.com/pasqal-io/pasqal-cloud
+https://pulser.readthedocs.io/
+https://pypi.org/project/pasqal-cloud/
+https://pypi.org/project/pulser/

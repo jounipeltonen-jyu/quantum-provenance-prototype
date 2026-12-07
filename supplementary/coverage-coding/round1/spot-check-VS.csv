@@ -1,0 +1,83 @@
+platform,attribute_id,excerpt_matches_source,field_or_path_exists_at_cutoff_version,note
+AQT,E10,yes,yes,"found at the first url, word-to-word"
+AQT,S4,yes,yes,"found at the first url, word-to-word"
+Amazon Braket,C3,yes,yes,"found at the third url, explicit sentence not found but same meaning"
+Amazon Braket,E5,yes,yes,"found at the first url, word-to-word"
+D-Wave,QC2,yes,yes,"found at the second url, word-to-word"
+D-Wave,QC7,yes,yes,"found at the first url, word-to-word"
+Google Quantum AI,Q4,yes,yes,"found at the first url, word-to-word"
+Google Quantum AI,QC8,yes,yes,"found at the second url, word-to-word"
+IBM Quantum,E7,yes,yes,"found at the first url, JobRunParamsEstimator...""""resilience_level"":{""description"":""How much resilience to build against errors"""""
+IBM Quantum,QC4,yes,yes,"found at the first url:
+""basis_gates"":{""description"":""List of basis gate names on the backend""
+""supported_instructions"":{""description"":""Instructions supported by the backend."""
+IQM Resonance,C6,yes,yes,"found at the second url gzip file https://files.pythonhosted.org/packages/source/i/iqm-client/iqm_client-34.0.4.tar.gz (CHANGELOG.md, Version 34.0.1) "
+IQM Resonance,QC3,yes,yes,"found at the first gzip file https://files.pythonhosted.org/packages/source/i/iqm-station-control-client/iqm_station_control_client-12.1.4.tar.gz, src/iqm/station_control/interface/models/static_quantum_architecture.py file"
+IonQ,E10,yes,yes,"found at the second url:
+paths:
+  /jobs/{UUID}:
+    get:
+      operationId: GetJob
+      parameters:
+        - description: >-
+            The UUID of the job — this UUID is provided in the response on job
+            creation."
+IonQ,QC9,yes,yes,"found at the first url:
+ location:
+          description: The location of the backend.
+          example: College Park, MD, USA
+          type: string"
+Microsoft Azure Quantum,E2,yes,yes,"found at first url:
+""outputDataUri"": {
+          ""type"": ""string"",
+          ""description"": ""The output blob uri. When a job finishes successfully, results will be uploaded to this blob."",
+          ""x-ms-mutability"": [
+            ""read"",
+            ""create""
+          ]
+        },"
+Microsoft Azure Quantum,E4,yes,yes,"found at the second url, word-to-word"
+Pasqal,QC4,yes,yes,"found at the first url, word-to-word"
+Pasqal,S5,yes,yes,"found at the first url, word-to-word"
+QuEra (Amazon Braket),C3,yes,yes,"found at the second url, word-to-word"
+QuEra (Amazon Braket),Q6,yes,yes,"found at the first url, word-to-word"
+Quandela,E2,yes,yes,"found at the fourth url:
+""results"": {
+            ""description"": ""Result as JSON string"",
+            ""example"": ""{\""key\"":\""value\""}"",
+            ""nullable"": true,
+            ""type"": ""string""
+          },
+…
+""/api/job/result/{job_id}"": {
+      ""get"": {
+        ""deprecated"": true,
+        ""description"": ""API for get result of a job by id.\n\nAuthenticate by `Cloud Job Token`.\n\nPermission granted only to the job creator"",
+"
+Quandela,Q4,yes,yes,"found at the first url, word-to-word"
+Quantinuum,E1,yes,yes,"found at the third url, word-to-word"
+Quantinuum,QC1,yes,yes,"could not access the first url with vrowser but with curl the stored file has :
+components.schemas.StoredDevice:
+Description: ""Nodes and edges that together make up a quantum device's connectivity graph.\n\nBased on pytket.architecture.Architecture."""
+Rigetti,E4,yes,yes,"found at the second url, word-to-word"
+Rigetti,S5,yes,yes,"found at the first url, word-to-word"
+VTT QX,C5,partly,partly,"In iqm-client 34.0.4 docs/user_guide_qiskit.rst:
+The actual job processing has three main steps,
+
+* ``compilation`` where the circuits are converted to instruction schedules,
+* ``execution`` where the instruction schedules are executed and the measurement results are returned, and
+* ``post_processing`` where the results are converted to the format expected by the client.
+
+The list contains a timestamp for the start and end of each step.
+For example, the timestamp of starting the circuit compilation is stored with the status ``compilation_started``.
+In the same way the other steps have their own timestamps with statuses consisting of the step name and a ``_started``
+or ``_ended`` suffix."
+VTT QX,E2,yes,yes,"found at the first url, word-to-word"
+qBraid,E2,yes,yes,"found at the first url, word-to-word"
+qBraid,E3,yes,yes,"found at the second url:
+""shots"": {
+            ""type"": ""integer"",
+            ""exclusiveMinimum"": 0,
+            ""title"": ""Shots"",
+            ""description"": ""Number of shots to execute""
+          },"

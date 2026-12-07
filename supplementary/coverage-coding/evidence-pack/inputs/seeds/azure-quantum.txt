@@ -1,0 +1,5 @@
+https://github.com/microsoft/qdk-python
+https://learn.microsoft.com/en-us/azure/quantum/
+https://learn.microsoft.com/en-us/azure/quantum/install-overview-qdk
+https://learn.microsoft.com/en-us/rest/api/azurequantum/
+https://pypi.org/project/azure-quantum/
