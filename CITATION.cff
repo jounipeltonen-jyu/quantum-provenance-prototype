@@ -14,11 +14,13 @@ authors:
     given-names: Jouni
     affiliation: "University of Jyväskylä; QMill Oy"
     orcid: "https://orcid.org/0009-0000-9673-9827"
-version: 0.1.0
-date-released: "2026-07-20"
-license: MIT
-repository-code: "https://github.com/qmill-org/quantum-provenance-prototype"
-doi: 10.5281/zenodo.21451599
+version: 0.2.0
+date-released: "2026-12-07"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/jounipeltonen-jyu/quantum-provenance-prototype"
+doi: 10.5281/zenodo.21451598
 keywords:
   - quantum computing
   - provenance

@@ -5,7 +5,7 @@ description = "Unified quantum provenance research prototype — reproducible pa
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.12,<3.14"
-authors = [{ name = "QMill" }]
+authors = [{ name = "Jouni Peltonen" }]
 keywords = ["quantum", "provenance", "reproducibility", "openapi"]
 
 dependencies = [

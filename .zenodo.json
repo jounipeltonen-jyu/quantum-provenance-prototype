@@ -1,8 +1,8 @@
 {
     "title": "Quantum Provenance Prototype: reproducible reference artifact",
-    "description": "Reference prototype, live-capture evidence and evaluation harness for an evidence-aware quantum-provenance contract with adapters for Amazon Braket, IBM Quantum, IonQ and Quandela. Accompanies the paper \"Toward Standardized Quantum Provenance: A Cross-Provider Analysis, Unified API, and Reference Prototype\". Reproducible offline from sanitized captures of real, purpose-run provider jobs; includes pre-registered baseline-comparison and failure-injection experiments and a reference HTTP service.",
+    "description": "Reference prototype, live-capture evidence and evaluation harness for an evidence-aware quantum-provenance contract with adapters for Amazon Braket, IBM Quantum, IonQ and Quandela. Accompanies the paper \"Toward Standardized Quantum Provenance: A Cross-Provider Analysis, Unified API, and Reference Prototype\". Reproducible offline from sanitized captures of real, purpose-run provider jobs; includes pre-registered baseline-comparison and failure-injection experiments, a reference HTTP service, and the coverage-coding instrument and data of the paper. Code is licensed under MIT; data and documentation in supplementary/ under CC BY 4.0.",
     "upload_type": "software",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "license": "MIT",
     "creators": [
         {

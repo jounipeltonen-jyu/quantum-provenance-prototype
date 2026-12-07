@@ -1,5 +1,5 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21451599.svg)](https://doi.org/10.5281/zenodo.21451599)
-[![ci](https://github.com/qmill-org/quantum-provenance-prototype/actions/workflows/ci.yml/badge.svg)](https://github.com/qmill-org/quantum-provenance-prototype/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21451598.svg)](https://doi.org/10.5281/zenodo.21451598)
+[![ci](https://github.com/jounipeltonen-jyu/quantum-provenance-prototype/actions/workflows/ci.yml/badge.svg)](https://github.com/jounipeltonen-jyu/quantum-provenance-prototype/actions/workflows/ci.yml)
 
 # Quantum Provenance Prototype
 
@@ -135,8 +135,14 @@ holds the conceptual API example from the paper.
 ## Citation
 
 Please cite via [`CITATION.cff`](CITATION.cff). Versions are archived at
-Zenodo; `0.1.0`: [10.5281/zenodo.21451599](https://doi.org/10.5281/zenodo.21451599).
+Zenodo under the concept DOI
+[10.5281/zenodo.21451598](https://doi.org/10.5281/zenodo.21451598), which
+resolves to the latest version; `0.1.0`:
+[10.5281/zenodo.21451599](https://doi.org/10.5281/zenodo.21451599).
 
 ## License
 
-[MIT](LICENSE) © 2026 QMill Oy.
+Code: [MIT](LICENSE) © 2026 Jouni Peltonen. Data and documentation in
+[`supplementary/`](supplementary): CC BY 4.0
+([`supplementary/LICENSE.md`](supplementary/LICENSE.md)). Version `0.1.0` was
+released © 2026 QMill Oy.

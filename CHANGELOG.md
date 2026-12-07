@@ -90,6 +90,16 @@ every capture taken after its tag is held-out data for it.
 - Licence: data and documentation in `supplementary/` under CC BY 4.0
   (`supplementary/LICENSE.md`); code remains MIT.
 
+### Ownership and metadata
+
+- Copyright holder Jouni Peltonen (the work is doctoral research at the
+  University of Jyväskylä; `0.1.0` was released © QMill Oy and is unchanged).
+- Repository moved to
+  `https://github.com/jounipeltonen-jyu/quantum-provenance-prototype`; the
+  former `qmill-org` URLs redirect.
+- Citation metadata (`CITATION.cff`, `.zenodo.json`): version 0.2.0,
+  affiliations, ORCID, the concept DOI, and both licences.
+
 ## 0.1.0 — 2026-07-20
 
 Artifact as submitted with the paper: in-process service, Braket, IBM and IonQ
