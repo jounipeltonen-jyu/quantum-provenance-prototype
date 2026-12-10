@@ -17,7 +17,7 @@ independent codings.
 | `evidence-pack/` | The AI-compiled evidence pack used for the second coding, with the agents' inputs ([README](evidence-pack/README.md)) |
 | `round1/` | The coding with cutoff 2026-07-19: both codings, the AI coders' ratings, the review, the resolution, the consistency check, and the final ratings ([README](round1/README.md)) |
 | `check_sheet.py` | Format check of a coding sheet against the template and the rubric |
-| `coverage.py` | Table 6 cells and sensitivity analysis (`table`), agreement between two sheets (`compare`), and the LaTeX of Table 6 and Appendix A (`latex`) |
+| `coverage.py` | Table 6 cells and sensitivity analysis (`table`), agreement between two sheets (`compare`), and the LaTeX of Table 6 and Appendix A (`latex`; the appendix uses rating macros `\ratD` … `\ratN` defined in the manuscript preamble) |
 | `make_workbook.py`, `make_blind_sample.py`, `make_review_tool.py` | Build the coding workbook from the template and the evidence pack, the blind-sample workbook, and a browser tool for reviewing or adjudicating two codings |
 
 ## Requirements

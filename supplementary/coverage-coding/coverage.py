@@ -198,13 +198,14 @@ PLATFORMS = [
     ("Microsoft Azure Quantum", "Microsoft Azure Quantum", "Azure", True),
     ("qBraid", "qBraid", "qBraid", True),
 ]
+# Appendix symbols: macros defined in the manuscript preamble (fill and shading follow the score)
 CODE = {
-    "direct": "D",
-    "derivable": "V",
-    "conditional": "C",
-    "application_only": "A",
-    "unavailable": "U",
-    "not_applicable": "--",
+    "direct": r"\ratD",
+    "derivable": r"\ratV",
+    "conditional": r"\ratC",
+    "application_only": r"\ratA",
+    "unavailable": r"\ratU",
+    "not_applicable": r"\ratN",
 }
 MACRO = {"comprehensive": r"\covfull", "partial": r"\covpart", "limited": r"\covnone"}
 SHADE = {"comprehensive": r"\cellcolor{gray!30}", "partial": r"\cellcolor{gray!12}", "limited": ""}
