@@ -229,6 +229,12 @@ captured after the `baseline-freeze` tag.
   *Fixed after being reported:* the retrieval layer no longer takes the
   per-randomization shots for the request; the record states requested shots
   as not exposed by the provider (the application can supply them).
+- **F18 Credentials in provider error text.** Found by the security tests of
+  the HTTP reference service, not by a capture: provider error messages were
+  copied verbatim into record warnings and evidence notes, so a credential
+  echoed by a provider reached the HTTP response and the record store. Fixed
+  by redacting credentials in free text; details in
+  [`protocols/http-service.md`](../protocols/http-service.md) (property S5).
 
 ## Quandela Belenos QPU (captured 2026-12-01, hold-out)
 
