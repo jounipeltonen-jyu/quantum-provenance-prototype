@@ -15,12 +15,22 @@ authors:
     affiliation: "University of Jyväskylä; QMill Oy"
     orcid: "https://orcid.org/0009-0000-9673-9827"
 version: 0.2.0
-date-released: "2026-12-07"
+date-released: "2026-12-11"
 license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/jounipeltonen-jyu/quantum-provenance-prototype"
-doi: 10.5281/zenodo.21451598
+doi: 10.5281/zenodo.25088934
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25088934
+    description: "Version 0.2.0"
+  - type: doi
+    value: 10.5281/zenodo.21451598
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: 10.5281/zenodo.21451599
+    description: "Version 0.1.0"
 keywords:
   - quantum computing
   - provenance

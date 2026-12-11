@@ -1,9 +1,9 @@
 # Changelog
 
-## 0.2.0 — unreleased (revision of the QIP submission)
+## 0.2.0 — 2026-12-11 (revision of the QIP submission)
 
-Responds to the reviews of the paper. `v0.1.0` (Zenodo
-10.5281/zenodo.21451599) is the artifact as submitted and is unchanged;
+Zenodo 10.5281/zenodo.25088934. Responds to the reviews of the paper.
+`v0.1.0` (Zenodo 10.5281/zenodo.21451599) is the artifact as submitted and is unchanged;
 every capture taken after its tag is held-out data for it.
 
 ### Live evidence

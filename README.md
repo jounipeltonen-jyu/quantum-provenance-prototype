@@ -15,7 +15,7 @@ from **sanitized captures of real, purpose-run provider jobs**; no network
 access or provider credentials are needed except to take new captures.
 
 Version `0.2.0` is the revision for the reviews; `0.1.0` (the artifact as
-submitted, DOI above) is unchanged. See [CHANGELOG.md](CHANGELOG.md).
+submitted; DOIs under [Citation](#citation)) is unchanged. See [CHANGELOG.md](CHANGELOG.md).
 
 | Field | Value |
 | --- | --- |
@@ -137,7 +137,8 @@ holds the conceptual API example from the paper.
 Please cite via [`CITATION.cff`](CITATION.cff). Versions are archived at
 Zenodo under the concept DOI
 [10.5281/zenodo.21451598](https://doi.org/10.5281/zenodo.21451598), which
-resolves to the latest version; `0.1.0`:
+resolves to the latest version; `0.2.0`:
+[10.5281/zenodo.25088934](https://doi.org/10.5281/zenodo.25088934); `0.1.0`:
 [10.5281/zenodo.21451599](https://doi.org/10.5281/zenodo.21451599).
 
 ## License
