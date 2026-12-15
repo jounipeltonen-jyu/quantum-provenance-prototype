@@ -31,7 +31,9 @@ same account are never captured into the repository.
 
 | Capture | Device | Created | Upstream outcome |
 |---|---|---|---|
-| `04470467…`, `0669f519…`, `2b9bc60e…` | IonQ Forte-1, IQM Emerald, Rigetti Cepheus-1-108Q | 2026-08-14 … 08-18 | `GetQuantumTask` → `ResourceNotFoundException` |
+| `04470467…` | Rigetti Cepheus-1-108Q (us-west-1) | 2026-08-15 | `GetQuantumTask` → `ResourceNotFoundException` |
+| `0669f519…` | IQM Garnet (eu-north-1) | 2026-08-17 | `GetQuantumTask` → `ResourceNotFoundException` |
+| `2b9bc60e…` | IonQ Forte-1 (us-east-1) | 2026-08-14 | `GetQuantumTask` → `ResourceNotFoundException` |
 | `c5f722a5…` (`e2-ionq-forte1-ghz5`) | IonQ Forte-1 (us-east-1) | 2026-11-18 | complete |
 | `e4279728…`, `8110d507…` (`e2-rigetti-cepheus-*`) | Rigetti Cepheus-1-108Q (us-west-1) | 2026-11-18 | complete |
 | `a55acc36…` (`e5-rigetti-cepheus-cancelled`) | Rigetti Cepheus-1-108Q (us-west-1) | 2026-11-18 | cancelled on purpose; no result |
@@ -42,6 +44,8 @@ is recorded in the ledger.
 
 The three tasks belong to the publicly archived realization-divergence
 campaign (183 tasks, 14–18 August 2026; Zenodo 10.5281/zenodo.22471564).
+Their devices and creation dates are taken from that campaign's run records,
+because the provider no longer returns them.
 
 Validation reports, one per adapter version, over the same captures:
 
