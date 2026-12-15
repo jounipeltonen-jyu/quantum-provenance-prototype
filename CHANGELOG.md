@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- `captures/README.md`: the three expired Braket tasks are listed one per row
+  with their devices from the campaign's run records. `0669f519…` ran on IQM
+  Garnet, not IQM Emerald, and the devices had been listed in a different order
+  from the task identifiers. Documentation only; no capture or result changes.
+
 ## 0.2.0 — 2026-12-11 (revision of the QIP submission)
 
 Zenodo 10.5281/zenodo.25088934. Responds to the reviews of the paper.
